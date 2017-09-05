@@ -4,7 +4,7 @@
 > * Ouvrir un localhost avec lite-serveur
 > * Les balises spécifiques aux smartphones
 
-***
+============
 
 
 ### Installer jQuery Mobile en local.
