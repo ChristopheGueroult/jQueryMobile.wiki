@@ -4,6 +4,10 @@
 > * Créer une première page jQuery Mobile
 > * Ouvrir un localhost avec lite-serveur
 
+
+***
+
+
 ### Installer jQuery Mobile en local.
 
 1. Télécharger **jquery.mobile-1.4.5.zip** depuis le site jQuery Mobile à l'adresse [http://jquerymobile.com/download/](http://jquerymobile.com/download/)
