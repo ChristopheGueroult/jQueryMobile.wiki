@@ -1,9 +1,8 @@
-> ## Ce que nous allons voir
-
+> ### Ce que nous allons aborder les points suivants :
 > * Implémenter jQuery Mobile en local
 > * Créer une première page jQuery Mobile
 > * Ouvrir un localhost avec lite-serveur
-
+> * Les balises spécifiques aux smartphones
 
 ***
 
