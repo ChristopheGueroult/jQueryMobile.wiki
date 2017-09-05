@@ -53,7 +53,29 @@ L'attribut role=main et la class=ui-content permettent de créer le corps de la 
 ````
 L'attribut data-role=footer permet de créer un pied de page.
 
-## Rendu final
+## Balises spécifiques aux smartphones
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+````
+Indique au smartphone qu'il ne doit plus redimensionner les éléments du site pour les adapter à son device. Le viewport prend la taille du device. Initialise la transformation à 1 pour 1. Les redimensionnements se feront désormais via les media queries dans le css.
+
+```html 
+<meta name="apple-mobile-web-app-capable" content="yes">
+````
+Permet d'afficher une web app en mode plein écran sur un smartphone ou une tablette. Fonctionne également sous Android.
+
+```html
+<link rel="apple-touch-icon" href="images/logo-jquerym.jpg">
+````
+Permet de définir une image d'icon pour ajouter l'application web à l'écran d'accueil du smartphone. L'icon prend les styles du téléphone (bords arrondis) comme pour les applications téléchargées sur les stores.
+
+```html
+<meta name="apple-touch-startup-image" content="images/ajax-loader.gif">
+````
+Permet d'afficher une image lors du chargement de la web app.
+
+## Démos
 
 [https://christophegueroult.github.io/jQueryMobile/CHAPITRE-01/p1.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-01/p1.html)
 [https://christophegueroult.github.io/jQueryMobile/CHAPITRE-01/p2.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-01/p2.html)
