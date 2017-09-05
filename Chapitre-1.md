@@ -23,3 +23,33 @@
 ```
 6. Terminal : lancer la commande **npm run dev**. 
 7. Ouvrir dans le navigateur **http://localhost:3000/CHAPITRE-01/p1.html**
+
+### Créer une page 
+
+```html
+<div data-role="page">
+   //code
+</div>
+```
+L'attribut data-role=page permet de délimiter un bloc représentant une page.
+
+```html
+<div data-role="header">
+   //code
+</div>
+````
+L'attribut data-role=header permet de créer une entête.
+
+```html
+<div role="main" class="ui-content">
+   //code
+</div>
+````
+L'attribut role=main et la class=ui-content permettent de créer le corps de la page.
+
+```html
+<div data-role="footer">
+   //code
+</div>
+````
+L'attribut data-role=footer permet de créer un pied de page.
