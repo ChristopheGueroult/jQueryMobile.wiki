@@ -11,4 +11,4 @@ Installer jQuery Mobile en local.
 <script type="text/javascript" src="jquery.min.js"></script>
 <script type="text/javascript" src="jquery.mobile-1.4.5.min.js"></script>
 ```
-Dans le Terminal lancer la commande npm run dev. Ouvrir dans le navigateur **http://localhost:3000/CHAPITRE-01/p1.html**
+Dans le Terminal lancer la commande **npm run dev**. Ouvrir dans le navigateur **http://localhost:3000/CHAPITRE-01/p1.html**
