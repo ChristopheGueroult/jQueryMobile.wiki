@@ -114,7 +114,7 @@ Ajouter la class `ui-li-icon` affiche les vignettes sous forme d'icons.
 
 ## Liste à deux actions
 
-L'attribut data-split-icon sur le <ul> permet d'ajouter une action sur une liste de liens. Pour ajouter un bouton contenant l'icon delete il suffit d'ajouter un <a> dans chaque <li>. Le texte contenu dans le deuxième <a> sera remplacé par l'icon delete grâce à l'attribut data-split-icon sur le <ul>.
+L'attribut `data-split-icon` sur le `<ul>` permet d'ajouter une action sur une liste de liens. Pour ajouter un bouton contenant l'icon _delete_ il suffit d'ajouter un `<a>` dans chaque `<li>`. Le texte contenu dans le deuxième `<a>` sera remplacé par l'icon _delete_ grâce à l'attribut `data-split-icon` sur le `<ul>`. Deux actions sont alors disponibles : le clic sur le lien et le clic sur le bouton _delete_ (il faudra ensuite écrire une fonction jQuery pour supprimer l'item correspondant).
 
 ```html
 <ul data-role="listview" data-inset="true" data-autodividers="true" data-split-icon="delete">
