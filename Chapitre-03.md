@@ -22,6 +22,8 @@ Par défaut 2 boutons peuvent être ajouté dans le header. Chacun d'eux se posi
 </div>
 ```
 
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header1-buttons.html)
+
 ### Positionner un bouton
 
 Si l'on insert un seul lien, le bouton se placera automatiquement à gauche, même si celui ci est inséré après le texte du header. Les class ui-btn-right et ui-btn-left permettent de positionner respectivement un bouton à droite ou à gauche.
