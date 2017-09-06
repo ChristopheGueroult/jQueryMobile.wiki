@@ -1,18 +1,18 @@
 ## Au cours de ce chapitre nous allons aborder les points suivants :
-> * Ajouter des boutons de navigation dans l'élément header
+> * Ajouter des boutons de navigation dans l'élément _header_
 > * Ajouter des boutons et liens de retour
-> * Travailler avec le footer
-> * Positionner le header et le footer
-> * Contenus en full screen
+> * Travailler avec le _footer_
+> * Positionner le _header_ et le _footer_
+> * Contenus en _full screen_
 > * Créer des barres de navigation
 > * Créer un menu de navigation persistant
 
 
-## Ajouter des boutons de navigation dans l'entête
+## Ajouter des boutons de navigation dans le _header_
 
 ### L'ajout de boutons
 
-Par défaut 2 boutons peuvent être ajouté dans le header. Chacun d'eux se positionnera à droite puis à gauche du header. Par défaut une balise <a> dans le header prendra la forme d'un bouton mais il est préférable d'ajouter  l'attribut data-role=button.  
+Par défaut 2 boutons peuvent être ajouté dans le _header_. Chacun d'eux se positionnera à droite puis à gauche du _header_. Par défaut une balise _<a>_ dans le _header_ prendra la forme d'un bouton mais il est préférable d'ajouter  l'attribut `data-role=button`.  
 
 ```html
 <div data-role="header">
