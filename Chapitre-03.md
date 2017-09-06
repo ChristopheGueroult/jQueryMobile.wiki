@@ -55,7 +55,7 @@ Les icons seront abordés lorsque nous verrons les formulaire jQuery Mobile mais
 
 ### boutons et liens de retour
 
-Dans le header l'attribut data-add-back-btn="true" ou dans le main l'attribut data-rel="back" permettent respectivement de créer un bouton de retour et un lien de retour.
+Dans le header l'attribut `data-add-back-btn="true"` ou dans le main l'attribut `data-rel="back"` permettent respectivement de créer un bouton de retour et un lien de retour.
 
 ```html
 <div data-role="header" data-add-back-btn="true">
@@ -69,7 +69,7 @@ Dans le header l'attribut data-add-back-btn="true" ou dans le main l'attribut da
 
 ### Personnaliser le texte d'un bouton de retour
 
-Un bouton de retour dans l'élément header contient par défaut le text "Back". Il est possible de personnaliser ce texte à l'aide de l'attribut data-back-btn-text="mon text".
+Un bouton de retour dans l'élément _header_ contient par défaut le text "Back". Il est possible de personnaliser ce texte à l'aide de l'attribut `data-back-btn-text="mon text"`.
 
 ```html
 <div data-role="header" data-add-back-btn="true" data-back-btn-text="retour">
@@ -81,7 +81,7 @@ Un bouton de retour dans l'élément header contient par défaut le text "Back".
 
 ### Un header de la hauteur d'un bouton de retour
 
-Si l'on ajoute un bouton de retour dans un header qui ne contient aucun texte, le header prendra 0 pixels de haut et le contenu du main glissera sous le bouton de retour. Il est possible de corriger ce problème en ajoutant dans le header une balise span avec l'attribut ui-title.
+Si l'on ajoute un bouton de retour dans un _header_ qui ne contient aucun texte, le _header_ prendra 0 pixels de haut et le contenu du _main_ glissera sous le bouton de retour. Il est possible de corriger ce problème en ajoutant dans le _header_ une balise `<span>` avec l'attribut `ui-title`.
 
 ```html
 <div data-role="header" data-add-back-btn="true" data-back-btn-text="retour" data-title="Un header vide">
@@ -91,11 +91,11 @@ Si l'on ajoute un bouton de retour dans un header qui ne contient aucun texte, l
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header5-header-with-just-button.html)
 
-## Travailler avec le footer
+## Travailler avec le _footer_
 
-### Ajouter des boutons dans le footer
+### Ajouter des boutons dans le _footer_
 
-Une balise <a> ajoute par défaut un lien avec l'aspect button dans le footer. L'attribut data-role=button est également utilisé pour ajouter des boutons dans le footer.
+Une balise `<a>` ajoute par défaut un lien avec l'aspect d'un bouton dans le _footer_. L'attribut `data-role=button` est également utilisé pour ajouter des boutons dans le _footer_.
 
 ```html
 <a href="cgv.html" data-role="button">CGV</a>
@@ -103,9 +103,9 @@ Une balise <a> ajoute par défaut un lien avec l'aspect button dans le footer. L
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer1-add-buttons.html)
 
-### Ajouter de l'espace de part et d'autre du footer
+### Ajouter de l'espace de part et d'autre du _footer_
 
-La class ui-bar sur le footer ajoute de l'espace de part et d'autre du footer.
+La class `ui-bar` sur le _footer_ ajoute de l'espace de part et d'autre du _footer_.
 
 ```html
 <div data-role="footer" class="ui-bar">
@@ -115,9 +115,9 @@ La class ui-bar sur le footer ajoute de l'espace de part et d'autre du footer.
 ````
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer2-buttons-with-spaces.html)
 
-## Positionner le header et le footer
+## Positionner le _header_ et le _footer_
 
-L'attribut data-position="fixed" permet de positionner le header et le footer respectivement en top et en bottom.
+L'attribut `data-position="fixed"` permet de positionner le _header_ et le _footer_ respectivement en haut et en bas de page.
 
 ```html
 <div data-role="header" data-position="fixed">
@@ -128,9 +128,9 @@ L'attribut data-position="fixed" permet de positionner le header et le footer re
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-fixed.html)
 
-## Contenu en full screen
+## Contenu en _full screen_
 
-Particulièrement utile pour les images en full screen, l'attribut  data-fullscreen="true" permet d'obtenir du full screen, applique une transparence sur le header et le footer. Lorsque l'on clique sur l'image, le header et le footer disparaissent pour laisser apparaitre l'image en full screen.
+Particulièrement utile pour les images en _full screen_, l'attribut  `data-fullscreen="true" `permet d'obtenir du _full screen_, applique une transparence sur le _header_ et le _footer_. Lorsque l'on clique sur l'image, le _header_ et le _footer_ disparaissent pour laisser apparaitre l'image en _full screen_.
 
 ```html 
 <div data-role="page" id="homePage">
@@ -155,7 +155,7 @@ Particulièrement utile pour les images en full screen, l'attribut  data-fullscr
 
 ### La barre de navigation
 
-Pour créer une barre de navigation dans le header ou dans le footer, il suffit d'utiliser un div avec l'attribut data-role="navbar" et d'y insérer une liste non ordonnée.
+Pour créer une barre de navigation dans le _header_ ou dans le _footer_, il suffit d'utiliser un `div` avec l'attribut `data-role="navbar"` et d'y insérer une liste non ordonnée.
 
 ```html
 <div data-role="navbar">
@@ -168,7 +168,7 @@ Pour créer une barre de navigation dans le header ou dans le footer, il suffit 
 
 ### Bouton actif sur la page en cours 
 
-La class ui-btn-active permet de mettre un bouton à l'état actif dans une barre de navigation.
+La class `ui-btn-active` permet de mettre un bouton à l'état actif dans une barre de navigation.
 
 ```html 
 <div data-role="navbar">
@@ -183,13 +183,13 @@ La class ui-btn-active permet de mettre un bouton à l'état actif dans une barr
 
 ## Créer un menu de navigation persistant
 
-Un menu tel que nous l'avons fait actuellement disparait quand on passe d'une page à l'autre en fonction de la  transition appliquée sur la page. De plus, quand on passe d'une page à l'autre, l'état actif du bouton de la page en cours ne persiste pas toujours. Il est possible de laisser apparaitre le menu quand on navigue de page en page. Pour cela il faut suivre ces quelques étapes dans le html : 
+Un menu tel que nous l'avons fait actuellement disparait quand on passe d'une page à l'autre en fonction de la  transition appliquée sur la page. De plus, l'état actif du bouton de la page en cours ne persiste pas toujours. Il est possible de laisser apparaitre le menu quand on navigue de page en page et de faire persister l'état actif des boutons. Pour cela il faut suivre ces quelques étapes dans le html : 
 
-1. Le div data-role="footer" doit être présent sur toutes les pages
-2. Le footer doit avoir le même attribut data-id sur toutes les pages
-3. Vous devez utiliser la class ui-btn-active sur la page active dans la navbar
+1. Le `div data-role="footer"` doit être présent sur toutes les pages
+2. Le _footer_ doit avoir le même attribut `data-id` sur toutes les pages
+3. Le lien actif doit avoir les class `ui-btn-active` et `ui-state-persist`
 4. Le footer doit avoir la même thème sur toutes les pages
-5. Le lien actif doit avoir les class ui-btn-active et ui-state-persist
+
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer-persisting-navbar.html)
 
