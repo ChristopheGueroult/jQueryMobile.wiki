@@ -5,7 +5,7 @@
 > * Positionner le header et le footer
 > * Contenus en full screen
 > * Créer des barres de navigation
-> * 
+> * Créer un menu de navigation persistant
 
 
 ## Ajouter des boutons de navigation dans l'entête
@@ -180,4 +180,17 @@ La class ui-btn-active permet de mettre un bouton à l'état actif dans une barr
 ````
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-navbar.html)
+
+## Créer un menu de navigation persistant
+
+Un menu tel que nous l'avons fait actuellement disparait quand on passe d'une page à l'autre en fonction de la  transition appliquée sur la page. De plus, quand on passe d'une page à l'autre, l'état actif du bouton de la page en cours ne persiste pas toujours. Il est possible de laisser apparaitre le menu quand on navigue de page en page. Pour cela il faut suivre ces quelques étapes dans le html : 
+
+1. Le div data-role="footer" doit être présent sur toutes les pages
+2. Le footer doit avoir le même attribut data-id sur toutes les pages
+3. Vous devez utiliser la class ui-btn-active sur la page active dans la navbar
+4. Le footer doit avoir la même thème sur toutes les pages
+5. Le lien actif doit avoir les class ui-btn-active et ui-state-persist
+
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer-persisting-navbar.html)
+
 
