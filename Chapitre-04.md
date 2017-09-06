@@ -21,7 +21,7 @@ Pour créer une liste avec la mise en forme jQuery Mobile il suffit d'ajouter l'
 
 ## Créer une liste de liens
 
-Comme en html classique, ajouter simple une balise <a> dans chaque <li>. jQuery Mobile ajoute un icon à droite de chaque ligne.
+Comme en html classique, ajouter simple une balise <a> dans chaque <li> . jQuery Mobile ajoute un icon à droite de chaque ligne.
 
 ```html
 <ul data-role="listview">
