@@ -1,10 +1,10 @@
 ## Au cours de ce chapitre nous allons aborder les points suivants :
 > * Ajouter des boutons de navigation dans l'élément header
-> * 
-> * 
-> * 
-> * 
-> * 
+> * Ajouter des boutons et liens de retour
+> * Travailler avec le footer
+> * Positionner le header et le footer
+> * Contenus en full screen
+> * Créer des barres de navigation
 > * 
 
 
@@ -45,6 +45,8 @@ Les icons seront abordés lorsque nous verrons les formulaire jQuery Mobile mais
 </div>
 ````
 
+## Ajouter des boutons et liens de retour
+
 ### boutons et liens de retour
 
 Dans le header l'attribut data-add-back-btn="true" ou dans le main l'attribut data-rel="back" permettent respectivement de créer un bouton de retour et un lien de retour.
@@ -58,6 +60,106 @@ Dans le header l'attribut data-add-back-btn="true" ou dans le main l'attribut da
     <p><a href="" data-rel="back">Page précédente</a></p>
 </div>
 ````
+### Personnaliser le texte d'un bouton de retour
+
+Un bouton de retour dans l'élément header contient par défaut le text "Back". Il est possible de personnaliser ce texte à l'aide de l'attribut data-back-btn-text="mon text".
+
+```html
+<div data-role="header" data-add-back-btn="true" data-back-btn-text="retour">
+    <h1>Accueil</h1>
+</div>
+````
+
+### Un header de la hauteur d'un bouton de retour
+
+Si l'on ajoute un bouton de retour dans un header qui ne contient aucun texte, le header prendra 0 pixels de haut et le contenu du main glissera sous le bouton de retour. Il est possible de corriger ce problème en ajoutant dans le header une balise span avec l'attribut ui-title.
+
+```html
+<div data-role="header" data-add-back-btn="true" data-back-btn-text="retour" data-title="Un header vide">
+    <span class="ui-title"></span>
+</div>
+````
+
+## Travailler avec le footer
+
+### Ajouter des boutons dans le footer
+
+Une balise <a> ajoute par défaut un lien avec l'aspect button dans le footer. L'attribut data-role=button est également utilisé pour ajouter des boutons dans le footer.
+
+```html
+<a href="cgv.html" data-role="button">CGV</a>
+````
+
+### Ajouter de l'espace de part et d'autre du footer
+
+La class ui-bar sur le footer ajoute de l'espace de part et d'autre du footer.
+
+```html
+<div data-role="footer" class="ui-bar">
+    <a href="mentions.html" data-role="button">Mentions légales</a>
+    <a href="cgv.html" data-role="button">CGV</a>
+</div>
+````
+
+## Positionner le header et le footer
+
+L'attribut data-position="fixed" permet de positionner le header et le footer respectivement en top et en bottom.
+
+```html
+<div data-role="header" data-position="fixed">
+</div
+<div data-role="footer" class="ui-bar" data-position="fixed">
+</div>
+```
+
+## Contenu en full screen
+
+Particulièrement utile pour les images en full screen, l'attribut  data-fullscreen="true" permet d'obtenir du full screen, applique une transparence sur le header et le footer. Lorsque l'on clique sur l'image, le header et le footer disparaissent pour laisser apparaitre l'image en full screen.
+
+```html 
+<div data-role="page" id="homePage">
+    <div data-role="header" data-position="fixed" data-fullscreen="true">
+        <h1>Accueil</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+        <img src="images/ville.jpg" style="width: 100%">
+    </div>
+
+    <div data-role="footer" class="ui-bar" data-position="fixed" data-fullscreen="true">
+        <a href="cgv.html" data-role="button">CGV</a>
+    </div>
+</div>
+```
+
+## Créer des barres de navigation
+
+### La barre de navigation
+
+Pour créer une barre de navigation dans le header ou dans le footer, il suffit d'utiliser un div avec l'attribut data-role="navbar" et d'y insérer une liste non ordonnée.
+
+```html
+<div data-role="navbar">
+    <ul>
+        <li><a href="#homePage">Accueil</a></li>
+	<li><a href="#aboutPage">A propos</a></li>
+    </ul>
+</div>
+````
+
+### Bouton actif sur la page en cours 
+
+La class ui-btn-active permet de mettre un bouton à l'état actif dans une barre de navigation.
+
+```html 
+<div data-role="navbar">
+    <ul>
+        <li><a href="#homePage" class="ui-btn-active">Accueil</a></li>
+	<li><a href="#aboutPage">A propos</a></li>
+    </ul>
+</div>
+````
+
 
 
 ## Démos
