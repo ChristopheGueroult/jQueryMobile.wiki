@@ -26,7 +26,7 @@ Par défaut 2 boutons peuvent être ajouté dans le _header_. Chacun d'eux se po
 
 ### Positionner un bouton
 
-Si l'on insert un seul lien, le bouton se placera automatiquement à gauche, même si celui ci est inséré après le texte du header. Les class ui-btn-right et ui-btn-left permettent de positionner respectivement un bouton à droite ou à gauche.
+Si l'on insert un seul lien, le bouton se placera automatiquement à gauche, même si celui ci est inséré après le texte du header. Les class `ui-btn-right` et `ui-btn-left` permettent de positionner respectivement un bouton à droite ou à gauche.
 
 ```html
 <div data-role="header">
