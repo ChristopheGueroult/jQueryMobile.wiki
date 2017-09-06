@@ -35,6 +35,8 @@ Si l'on insert un seul lien, le bouton se placera automatiquement à gauche, mê
 </div>
 ````
 
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header2-button-position.html)
+
 ### Un bouton avec un icon
 
 Les icons seront abordés lorsque nous verrons les formulaire jQuery Mobile mais l'exemple suivant illustre l'ajout d'icons dans un bouton.
@@ -46,6 +48,8 @@ Les icons seront abordés lorsque nous verrons les formulaire jQuery Mobile mais
     <a href="contact.html" data-role="button" data-icon="mail">Contact</a>
 </div>
 ````
+
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header3-icons-in-buttons.html)
 
 ## Ajouter des boutons et liens de retour
 
@@ -62,6 +66,7 @@ Dans le header l'attribut data-add-back-btn="true" ou dans le main l'attribut da
     <p><a href="" data-rel="back">Page précédente</a></p>
 </div>
 ````
+
 ### Personnaliser le texte d'un bouton de retour
 
 Un bouton de retour dans l'élément header contient par défaut le text "Back". Il est possible de personnaliser ce texte à l'aide de l'attribut data-back-btn-text="mon text".
@@ -71,6 +76,8 @@ Un bouton de retour dans l'élément header contient par défaut le text "Back".
     <h1>Accueil</h1>
 </div>
 ````
+
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header4-back-button.html)
 
 ### Un header de la hauteur d'un bouton de retour
 
@@ -82,6 +89,8 @@ Si l'on ajoute un bouton de retour dans un header qui ne contient aucun texte, l
 </div>
 ````
 
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header5-header-with-just-button.html)
+
 ## Travailler avec le footer
 
 ### Ajouter des boutons dans le footer
@@ -91,6 +100,8 @@ Une balise <a> ajoute par défaut un lien avec l'aspect button dans le footer. L
 ```html
 <a href="cgv.html" data-role="button">CGV</a>
 ````
+
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer1-add-buttons.html)
 
 ### Ajouter de l'espace de part et d'autre du footer
 
@@ -102,6 +113,7 @@ La class ui-bar sur le footer ajoute de l'espace de part et d'autre du footer.
     <a href="cgv.html" data-role="button">CGV</a>
 </div>
 ````
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer2-buttons-with-spaces.html)
 
 ## Positionner le header et le footer
 
@@ -113,6 +125,8 @@ L'attribut data-position="fixed" permet de positionner le header et le footer re
 <div data-role="footer" class="ui-bar" data-position="fixed">
 </div>
 ```
+
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-fixed.html)
 
 ## Contenu en full screen
 
@@ -133,6 +147,9 @@ Particulièrement utile pour les images en full screen, l'attribut  data-fullscr
     </div>
 </div>
 ```
+
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-data-fullscreen.html)
+
 
 ## Créer des barres de navigation
 
@@ -162,11 +179,5 @@ La class ui-btn-active permet de mettre un bouton à l'état actif dans une barr
 </div>
 ````
 
+[Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-navbar.html)
 
-
-## Démos
-
-[https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p1.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p1.html)
-[https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p2.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p2.html)
-[https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p3.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p3.html)
-[https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p4.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p4.html)
