@@ -1,18 +1,18 @@
-## Au cours de ce chapitre nous allons aborder les points suivants :
-> * Ajouter des boutons de navigation dans l'élément _header_
-> * Ajouter des boutons et liens de retour
-> * Travailler avec le _footer_
-> * Positionner le _header_ et le _footer_
-> * Contenus en _full screen_
-> * Créer des barres de navigation
-> * Créer un menu de navigation persistant
+## Notions abordées lors de ce chapitre
 
+* <a href="#addHb">Ajouter des boutons de navigation dans le header</a>
+* <a href="#addBreturn">Ajouter des boutons et liens de retour</a>
+* <a href="#tFooter">Travailler avec le footer</a>
+* <a href="#posHf">Positionner le header et le footer</a>
+* <a href="#fullScreen">Contenus en full screen</a>
+* <a href="#navbar">Créer des barres de navigation</a>
+* <a href="#persistnav">Créer un menu de navigation persistant</a>
 
-## Ajouter des boutons de navigation dans le _header_
+<h2 id="addHb">Ajouter des boutons de navigation dans le header</h2>
 
 ### L'ajout de boutons
 
-Par défaut 2 boutons peuvent être ajouté dans le _header_. Chacun d'eux se positionnera à droite puis à gauche du _header_. Par défaut une balise _<a>_ dans le _header_ prendra la forme d'un bouton mais il est préférable d'ajouter  l'attribut `data-role=button`.  
+Par défaut 2 boutons peuvent être ajouté dans le header. Chacun d'eux se positionnera à droite puis à gauche du header. Par défaut une balise `<a>` dans le header prendra la forme d'un bouton mais il est préférable d'ajouter  l'attribut `data-role=button`.  
 
 ```html
 <div data-role="header">
@@ -51,7 +51,7 @@ Les icons seront abordés lorsque nous verrons les formulaire jQuery Mobile mais
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header3-icons-in-buttons.html)
 
-## Ajouter des boutons et liens de retour
+<h2 id="addBreturn">Ajouter des boutons et liens de retour</h2>
 
 ### boutons et liens de retour
 
@@ -69,7 +69,7 @@ Dans le header l'attribut `data-add-back-btn="true"` ou dans le main l'attribut 
 
 ### Personnaliser le texte d'un bouton de retour
 
-Un bouton de retour dans l'élément _header_ contient par défaut le text "Back". Il est possible de personnaliser ce texte à l'aide de l'attribut `data-back-btn-text="mon text"`.
+Un bouton de retour dans l'élément header contient par défaut le text "Back". Il est possible de personnaliser ce texte à l'aide de l'attribut `data-back-btn-text="mon text"`.
 
 ```html
 <div data-role="header" data-add-back-btn="true" data-back-btn-text="retour">
@@ -81,7 +81,7 @@ Un bouton de retour dans l'élément _header_ contient par défaut le text "Back
 
 ### Un header de la hauteur d'un bouton de retour
 
-Si l'on ajoute un bouton de retour dans un _header_ qui ne contient aucun texte, le _header_ prendra 0 pixels de haut et le contenu du _main_ glissera sous le bouton de retour. Il est possible de corriger ce problème en ajoutant dans le _header_ une balise `<span>` avec l'attribut `ui-title`.
+Si l'on ajoute un bouton de retour dans un header qui ne contient aucun texte, le header prendra 0 pixels de haut et le contenu du main glissera sous le bouton de retour. Il est possible de corriger ce problème en ajoutant dans le header une balise `<span>` avec l'attribut `ui-title`.
 
 ```html
 <div data-role="header" data-add-back-btn="true" data-back-btn-text="retour" data-title="Un header vide">
@@ -91,11 +91,11 @@ Si l'on ajoute un bouton de retour dans un _header_ qui ne contient aucun texte,
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header5-header-with-just-button.html)
 
-## Travailler avec le _footer_
+<h2 id="tFooter">Travailler avec le footer</h2>
 
 ### Ajouter des boutons dans le _footer_
 
-Une balise `<a>` ajoute par défaut un lien avec l'aspect d'un bouton dans le _footer_. L'attribut `data-role=button` est également utilisé pour ajouter des boutons dans le _footer_.
+Une balise `<a>` ajoute par défaut un lien avec l'aspect d'un bouton dans le footer. L'attribut `data-role=button` est également utilisé pour ajouter des boutons dans le footer.
 
 ```html
 <a href="cgv.html" data-role="button">CGV</a>
@@ -105,7 +105,7 @@ Une balise `<a>` ajoute par défaut un lien avec l'aspect d'un bouton dans le _f
 
 ### Ajouter de l'espace de part et d'autre du _footer_
 
-La class `ui-bar` sur le _footer_ ajoute de l'espace de part et d'autre du _footer_.
+La class `ui-bar` sur le footer ajoute de l'espace de part et d'autre du footer.
 
 ```html
 <div data-role="footer" class="ui-bar">
@@ -115,9 +115,9 @@ La class `ui-bar` sur le _footer_ ajoute de l'espace de part et d'autre du _foot
 ````
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer2-buttons-with-spaces.html)
 
-## Positionner le _header_ et le _footer_
+<h2 id="posHf">Positionner le header et le footer</h2>
 
-L'attribut `data-position="fixed"` permet de positionner le _header_ et le _footer_ respectivement en haut et en bas de page.
+L'attribut `data-position="fixed"` permet de positionner le header et le footer respectivement en haut et en bas de page.
 
 ```html
 <div data-role="header" data-position="fixed">
@@ -128,9 +128,9 @@ L'attribut `data-position="fixed"` permet de positionner le _header_ et le _foot
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-fixed.html)
 
-## Contenu en _full screen_
+<h2 id="fullScreen">Contenus en full screen</h2>
 
-Particulièrement utile pour les images en _full screen_, l'attribut  `data-fullscreen="true" `permet d'obtenir du _full screen_, applique une transparence sur le _header_ et le _footer_. Lorsque l'on clique sur l'image, le _header_ et le _footer_ disparaissent pour laisser apparaitre l'image en _full screen_.
+Particulièrement utile pour les images en _full screen_, l'attribut  `data-fullscreen="true" `permet d'obtenir du full screen, applique une transparence sur le header et le footer. Lorsque l'on clique sur l'image, le header et le footer disparaissent pour laisser apparaître l'image en full screen.
 
 ```html 
 <div data-role="page" id="homePage">
@@ -150,12 +150,11 @@ Particulièrement utile pour les images en _full screen_, l'attribut  `data-full
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-data-fullscreen.html)
 
-
-## Créer des barres de navigation
+<h2 id="navbar">Créer des barres de navigation</h2>
 
 ### La barre de navigation
 
-Pour créer une barre de navigation dans le _header_ ou dans le _footer_, il suffit d'utiliser un `div` avec l'attribut `data-role="navbar"` et d'y insérer une liste non ordonnée.
+Pour créer une barre de navigation dans le header ou dans le footer, il suffit d'utiliser un `div` avec l'attribut `data-role="navbar"` et d'y insérer une liste non ordonnée.
 
 ```html
 <div data-role="navbar">
@@ -181,7 +180,7 @@ La class `ui-btn-active` permet de mettre un bouton à l'état actif dans une ba
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/header-footer-navbar.html)
 
-## Créer un menu de navigation persistant
+<h2 id="persistnav">Créer un menu de navigation persistant</h2>
 
 Un menu tel que nous l'avons fait actuellement disparait quand on passe d'une page à l'autre en fonction de la  transition appliquée sur la page. De plus, l'état actif du bouton de la page en cours ne persiste pas toujours. Il est possible de laisser apparaitre le menu quand on navigue de page en page et de faire persister l'état actif des boutons. Pour cela il faut suivre ces quelques étapes dans le html : 
 
@@ -190,7 +189,4 @@ Un menu tel que nous l'avons fait actuellement disparait quand on passe d'une pa
 3. Le lien actif doit avoir les class `ui-btn-active` et `ui-state-persist`
 4. Le footer doit avoir la même thème sur toutes les pages
 
-
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-03/footer-persisting-navbar.html)
-
-
