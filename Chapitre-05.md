@@ -70,5 +70,22 @@ Le script utilisé dans cet exemple demande des coordonnées latitude/longitude 
 <script async defer src="https://maps.googleapis.com/maps/api/js?key=YourApiKey&callback=initMap"></script>
 ````
 
+A ce stade la carte s'affiche sur la page " nous trouver ", uniquement si l'on rafraîchit manuellement la page car celle-ci est appelée avec Ajax. Pour l'instant, nous allons faire un lien vers cette page sans appel Ajax en utilisant l'attribut `data-ajax="false"` et l'attribut `data-prefetch="true"` sur la page _index.html_ pour diminuer le temps de chargement.
+
+```html
+<li><a data-ajax="false" data-prefetch="true" href="findus.html">Nous trouver</a></li>
+```
+
+Il ne nous reste qu'à ajouter un lien de retour sur la page " nous trouver " et le tour est joué.
+
+```html
+<div data-role="header" data-position="fixed">
+    <h1>Nous trouver</h1>
+    <a href="index.html" data-rel="back">Retour</a>
+</div>
+```
+
 <h2 id="menus">La page "Menus"</h2>
+
+
 <h2 id="contact">La page "Nous contacter"</h2>
