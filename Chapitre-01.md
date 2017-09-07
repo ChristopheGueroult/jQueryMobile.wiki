@@ -1,57 +1,59 @@
-## Au cours de ce chapitre nous allons aborder les points suivants :
-> * Implémenter jQuery Mobile en local
-> * Créer une première page jQuery Mobile
-> * Ouvrir un localhost avec lite-serveur
-> * Les balises spécifiques aux smartphones
+## Notions abordées lors de ce chapitre 
 
+> * <a href="#installJqm">Installer jQuery Mobile en local</a>
+> * <a href="#createPage">Créer une première page jQuery Mobile</a>
+> * <a href="#liteServer">Ouvrir un localhost avec lite-serveur</a>
+> * <a href="#specialTags">Les balises spécifiques aux smartphones</a>
 
+<h2 id="installJqm">Installer jQuery Mobile en local</h2>
 
-
-## Installer jQuery Mobile en local.
-
-1. Télécharger **jquery.mobile-1.4.5.zip** depuis le site jQuery Mobile à l'adresse [http://jquerymobile.com/download/](http://jquerymobile.com/download/)
-2. Dans le dossier demos, extraire les fichiers **js/jquery.min.js**, **js/jquery.mobile-1.4.5.min.js**
-3. Extraire à la racine le fichier **jquery.mobile-1.4.5.css**
-4. Extraire à la racine le dossier **images**
-5. Ajouter les balises link et script dans la page html
+* Télécharger _jquery.mobile-1.4.5.zip_ depuis le site jQuery Mobile à l'adresse [http://jquerymobile.com/download/](http://jquerymobile.com/download/)
+* Dans le dossier _demos_, extraire les fichiers _js/jquery.min.js_, _js/jquery.mobile-1.4.5.min.js_
+* Extraire à la racine le fichier _jquery.mobile-1.4.5.css_
+* Extraire à la racine le dossier _images_
+* Ajouter les balises `link `et `script `dans la page html
 
 ```html
 <link rel="stylesheet" href="jquery.mobile-1.4.5.min.css" />
 <script type="text/javascript" src="jquery.min.js"></script>
 <script type="text/javascript" src="jquery.mobile-1.4.5.min.js"></script>
 ```
-6. Terminal : lancer la commande **npm run dev**. 
-7. Ouvrir dans le navigateur **http://localhost:3000/CHAPITRE-01/p1.html**
 
-## Créer une page 
+<h2 id="createPage">Créer une première page jQuery Mobile</h2> 
 
 ```html
 <div data-role="page">
    //code
 </div>
 ```
-L'attribut data-role=page permet de délimiter un bloc représentant une page.
+L'attribut `data-role=page` permet de délimiter un bloc représentant une page.
 
 ```html
 <div data-role="header">
    //code
 </div>
 ````
-L'attribut data-role=header permet de créer une entête.
+L'attribut `data-role=header` permet de créer une entête.
 
 ```html
 <div role="main" class="ui-content">
    //code
 </div>
 ````
-L'attribut role=main et la class=ui-content permettent de créer le corps de la page.
+L'attribut `role=main` et la `class=ui-content` permettent de créer le corps de la page.
 
 ```html
 <div data-role="footer">
    //code
 </div>
 ````
-L'attribut data-role=footer permet de créer un pied de page.
+L'attribut `data-role=footer` permet de créer un pied de page.
+
+<h2 id="liteServer">Ouvrir un localhost avec lite-serveur</h2>
+
+> Terminal : 
+> * `npm run dev` 
+> * Ouvrir dans le navigateur http://localhost:3000/CHAPITRE-01/p1.html
 
 ## Balises spécifiques aux smartphones
 
