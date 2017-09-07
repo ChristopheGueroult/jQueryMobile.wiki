@@ -1,3 +1,5 @@
+# Préparer son premier projet jQuery Mobile
+
 ## Notions abordées lors de ce chapitre 
 
 * <a href="#installJqm">Installer jQuery Mobile en local</a>
