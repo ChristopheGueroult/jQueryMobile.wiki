@@ -55,7 +55,7 @@ Le script utilisé dans cet exemple demande des coordonnées latitude/longitude 
 
 ```html
 <script>
-      function initMap() {
+    function initMap() {
         var paris = {lat: 48.8232469, lng: 2.3265347999999904};
         var map = new google.maps.Map(document.getElementById('map'), {
           zoom: 16,
@@ -65,10 +65,9 @@ Le script utilisé dans cet exemple demande des coordonnées latitude/longitude 
           position: paris,
           map: map
         });
-      }
-    </script>
-        <script async defer src="https://maps.googleapis.com/maps/api/js?key=YourApiKey&callback=initMap">
-    </script>
+    }
+</script>
+<script async defer src="https://maps.googleapis.com/maps/api/js?key=YourApiKey&callback=initMap"></script>
 ````
 
 <h2 id="menus">La page "Menus"</h2>
