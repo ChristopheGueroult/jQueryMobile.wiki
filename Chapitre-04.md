@@ -1,10 +1,10 @@
-## Au cours de ce chapitre nous allons aborder les points suivants :
-> * Créer une liste
-> * Créer une liste de liens
-> * Travailler avec les fonctions dédiées aux listes
+## Notions abordées lors de ce chapitre
 
+* <a href="#createList">Créer une liste</a>
+* <a href="#createLinkList">Créer une liste de liens</a>
+* <a href="#listFunc">Travailler avec les fonctions dédiées aux listes</a>
 
-## Créer une liste
+<h2 id="createList">Créer une liste</h2>
 
 Pour créer une liste avec la mise en forme jQuery Mobile il suffit d'ajouter l'attribut `data-role="listview"` sur un élément `<ul>` (ou `<ol>` pour les listes ordonnées.  
 
@@ -19,9 +19,9 @@ Pour créer une liste avec la mise en forme jQuery Mobile il suffit d'ajouter l'
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-04/c4-simple-list.html)
 
-## Créer une liste de liens
+<h2 id="createLinkList">Créer une liste de liens</h2>
 
-Comme en html classique, ajouter simple une balise <a> dans chaque `<li>`. jQuery Mobile ajoute un icon à droite de chaque ligne.
+Comme en html classique, ajouter simple une balise `<a>` dans chaque `<li>`. jQuery Mobile ajoute un icon à droite de chaque ligne.
 
 ```html
 <ul data-role="listview">
@@ -34,7 +34,7 @@ Comme en html classique, ajouter simple une balise <a> dans chaque `<li>`. jQuer
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-04/c4-list-with-links.html)
 
-## Travailler avec les fonctions dédiées aux listes
+<h2 id="listFunc">Travailler avec les fonctions dédiées aux listes</h2>
 
 ### Liste insérée
 
@@ -48,6 +48,7 @@ L'utilisation de l'attribut `data-inset="true"` permet d'obtenir une liste insé
     <li><a href="c4-nathalie.html">Nathalie Martin</a></li>
 </ul>
 ````
+
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-04/c4-inset-list.html)
 
 ### Ajouter des diviseurs
@@ -114,7 +115,7 @@ Ajouter la class `ui-li-icon` affiche les vignettes sous forme d'icons.
 
 ## Liste à deux actions
 
-L'attribut `data-split-icon` sur le `<ul>` permet d'ajouter une action sur une liste de liens. Pour ajouter un bouton contenant l'icon _delete_ il suffit d'ajouter un `<a>` dans chaque `<li>`. Le texte contenu dans le deuxième `<a>` sera remplacé par l'icon _delete_ grâce à l'attribut `data-split-icon` sur le `<ul>`. Deux actions sont alors disponibles : le clic sur le lien et le clic sur le bouton _delete_ (il faudra ensuite écrire une fonction jQuery pour supprimer l'item correspondant).
+L'attribut `data-split-icon` sur le `<ul>` permet d'ajouter une action sur une liste de liens. Pour ajouter un bouton contenant l'icon _delete_ il suffit d'ajouter un `<a>` dans chaque `<li>`. Le texte contenu dans le deuxième `<a>` sera remplacé par l'icon "delete" grâce à l'attribut `data-split-icon` sur le `<ul>`. Deux actions sont alors disponibles : le clic sur le lien et le clic sur le bouton "delete" (il faudra ensuite écrire une fonction jQuery pour supprimer l'item correspondant).
 
 ```html
 <ul data-role="listview" data-inset="true" data-autodividers="true" data-split-icon="delete">
@@ -126,5 +127,3 @@ L'attribut `data-split-icon` sur le `<ul>` permet d'ajouter une action sur une l
 ````
 
 [Voir la démo](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-04/c4-split-button-list.html)
-
-
