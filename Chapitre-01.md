@@ -1,9 +1,9 @@
 ## Notions abordées lors de ce chapitre 
 
-> * <a href="#installJqm">Installer jQuery Mobile en local</a>
-> * <a href="#createPage">Créer une première page jQuery Mobile</a>
-> * <a href="#liteServer">Ouvrir un localhost avec lite-serveur</a>
-> * <a href="#specialTags">Les balises spécifiques aux smartphones</a>
+* <a href="#installJqm">Installer jQuery Mobile en local</a>
+* <a href="#createPage">Créer une première page jQuery Mobile</a>
+* <a href="#liteServer">Ouvrir un localhost avec lite-serveur</a>
+* <a href="#specialTags">Les balises spécifiques aux smartphones</a>
 
 <h2 id="installJqm">Installer jQuery Mobile en local</h2>
 
