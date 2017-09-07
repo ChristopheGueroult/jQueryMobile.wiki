@@ -61,7 +61,7 @@ jQuery Mobile exécute un appel Ajax pour charger le fichier programme.html à l
 
 <h2 id="title">Surcharger le title des pages sur un même fichier</h2>
 
-Vous remarquerez que lorsque l'on affiche deux pages sur deux fichiers différents, le _title_ change car chaque fichier dispose de sa propre balise `<title>`. Notez cependant que lorsque l'on affiche deux pages présentes sur un même fichier, le contenu de la balise `<title>` change aussi. Cela est du au fait que jQuery Mobile utilise le contenu de l'élément `data-role=header` pour modifier le contenu de la balise `<title>`. Il est possible de surcharger le _title_ en utilisant l'attributdata-t itle _sur le bloc de page comme ceci : 
+Vous remarquerez que lorsque l'on affiche deux pages sur deux fichiers différents, le _title_ change car chaque fichier dispose de sa propre balise `<title>`. Notez cependant que lorsque l'on affiche deux pages présentes sur un même fichier, le contenu de la balise `<title>` change aussi. Cela est du au fait que jQuery Mobile utilise le contenu de l'élément `data-role=header` pour modifier le contenu de la balise `<title>`. Il est possible de surcharger le _title_ en utilisant l'attribut `data-title` sur le bloc de page comme ceci : 
 
 ```html
 <div data-role="page" id="aboutPage" data-title="Tout savoir sur la formation jQuery Mobile">
@@ -69,24 +69,23 @@ Vous remarquerez que lorsque l'on affiche deux pages sur deux fichiers différen
 
 <h2 id="pre">Pré-charger des contenus</h2>
 
-Une web application peut contenir de très nombreuses pages. Aussi, mettre toutes les pages dans un seul et même fichier peut aboutir à une application longue à charger et difficile à maintenir. Il est donc préférable d'utiliser plusieurs fichiers. Cependant, le chargement de fichiers prend du temps. Il est possible de pré-charger des fichiers dès le lancement de l'application en utilisant l'attribut _data-prefetch_
+Une web application peut contenir de très nombreuses pages. Aussi, mettre toutes les pages dans un seul et même fichier peut aboutir à une application longue à charger et difficile à maintenir. Il est donc préférable d'utiliser plusieurs fichiers. Cependant, le chargement de fichiers prend du temps. Il est possible de pré-charger des fichiers dès le lancement de l'application en utilisant l'attribut `data-prefetch`
 
 ```html
 <p><a href="programme.html" data-prefetch="true">Programme de la formation</a>.</p>
 ````
+
 Néanmoins pré-charger toutes les pages au chargement de l'application revient à mettre toutes les pages dans un même fichier au niveau du temps de chargement. Il est donc souhaitable de ne pré-charger que les pages importantes, celles consultées le plus souvent pour apporter une meilleure expérience utilisateur.
 
 <h2 id="trans">Appliquer une transition entre chaque page</h2>
 
-Il est possible de configurer jQuery Mobile en global pour les transitions entre chaque page. Nous reviendrons plus tard sur ce sujet. Pour effectuer une transition sur un lien spécifique, il suffit d'utiliser l'attribut _data-transition_.
+Il est possible de configurer jQuery Mobile en global pour les transitions entre chaque page. Nous reviendrons plus tard sur ce sujet. Pour effectuer une transition sur un lien spécifique, il suffit d'utiliser l'attribut `data-transition`.
 
-Les différentes transitions proposées sont : _fade_ (par defaut), _flip_, _flow_, _pop_, _slide_, _slidedown_, _slidefade_, _turn_ et _done_.
+Les différentes transitions proposées sont : `fade `(par defaut), `flip`, `flow`, `pop`, `slide`, `slidedown`, `slidefade`, `turn `et `done`.
 
 ```html
 <a href="p4.html" data-transition="pop">Revenir à la page p4</a>
 ````
-
-## Démos
 
 [https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p1.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p1.html)
 [https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p2.html](https://christophegueroult.github.io/jQueryMobile/CHAPITRE-02/p2.html)
