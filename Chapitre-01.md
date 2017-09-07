@@ -55,16 +55,18 @@ L'attribut `data-role=footer` permet de créer un pied de page.
 > * `npm run dev` 
 > * Ouvrir dans le navigateur http://localhost:3000/CHAPITRE-01/p1.html
 
-## Balises spécifiques aux smartphones
+<h2 id="specialTags">Balises spécifiques aux smartphones</h2>
 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ````
+
 Indique au smartphone qu'il ne doit plus redimensionner les éléments du site pour les adapter à son device. Le viewport prend la taille du device. Initialise la transformation à 1 pour 1. Les redimensionnements se feront désormais via les media queries dans le css.
 
 ```html 
 <meta name="apple-mobile-web-app-capable" content="yes">
 ````
+
 Permet d'afficher une web app en mode plein écran sur un smartphone ou une tablette. Fonctionne également sous Android.
 
 ```html
@@ -75,6 +77,7 @@ Permet de définir une image d'icon pour ajouter l'application web à l'écran d
 ```html
 <meta name="apple-touch-startup-image" content="images/ajax-loader.gif">
 ````
+
 Permet d'afficher une image lors du chargement de la web app.
 
 ## Démos
