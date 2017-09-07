@@ -1,3 +1,5 @@
+# Travailler avec les pages
+
 ## Notions abordées lors de ce chapitre
 
 * <a href="#cdnJqm">Implémenter jQuery Mobile à partir d'un CDN</a>
