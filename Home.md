@@ -10,17 +10,17 @@
 * [Git documentation](https://git-scm.com/docs)
 
 ### jQuery Mobile
-[Téléchargements](http://jquerymobile.com/download/)
-[Api documentation](http://api.jquerymobile.com/)
-[Demo et snippets](http://demos.jquerymobile.com/1.4.5/)
+* [Téléchargements](http://jquerymobile.com/download/)
+* [Api documentation](http://api.jquerymobile.com/)
+* [Demo et snippets](http://demos.jquerymobile.com/1.4.5/)
 
 ### Sublime Text 
-[Sélection de plugins](http://aslanbakan.com/en/blog/33-essential-sublime-text-plugins-for-all-developers/)
-[Téléchargements](https://www.sublimetext.com/3)
-[Package Control installation](https://packagecontrol.io/installation)
+* [Sélection de plugins](http://aslanbakan.com/en/blog/33-essential-sublime-text-plugins-for-all-developers/)
+* [Téléchargements](https://www.sublimetext.com/3)
+* [Package Control installation](https://packagecontrol.io/installation)
 
 ### Cmder
-[Téléchargements](http://cmder.net/)
+* [Téléchargements](http://cmder.net/)
 
 <h2 id="contact">Rester en contact</h2>
 
