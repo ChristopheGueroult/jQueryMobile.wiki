@@ -2,15 +2,25 @@
 
 * <a href="#liensUtiles">Liens utiles</a>
 * <a href="#contact">Rester en contact</a>
-* <a href="https://github.com/ChristopheGueroult/FormationAngular/wiki/00.-D%C3%A9marrage">Démarrer la formation</a>
+* <a href="https://github.com/ChristopheGueroult/jQueryMobile/wiki/Chapitre-01">Démarrer la formation</a>
 
 <h2 id="liensUtiles">Liens utiles</h2>
 
-### Angular 
+### Git 
+* [Git documentation](https://git-scm.com/docs)
 
-* [Documentation Angular](https://angular.io/docs)
-* [Github Angular CLI](https://github.com/angular/angular-cli/)
-* [Github Wiki Angular](https://github.com/angular/angular-cli/wiki)
+### jQuery Mobile
+[Téléchargements](http://jquerymobile.com/download/)
+[Api documentation](http://api.jquerymobile.com/)
+[Demo et snippets](http://demos.jquerymobile.com/1.4.5/)
+
+### Sublime Text 
+[Sélection de plugins](http://aslanbakan.com/en/blog/33-essential-sublime-text-plugins-for-all-developers/)
+[Téléchargements](https://www.sublimetext.com/3)
+[Package Control installation](https://packagecontrol.io/installation)
+
+### Cmder
+[Téléchargements](http://cmder.net/)
 
 <h2 id="contact">Rester en contact</h2>
 
