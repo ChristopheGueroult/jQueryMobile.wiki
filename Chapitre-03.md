@@ -1,3 +1,5 @@
+# Header, Footer et barres de navigation
+
 ## Notions abordées lors de ce chapitre
 
 * <a href="#addHb">Ajouter des boutons de navigation dans le header</a>
