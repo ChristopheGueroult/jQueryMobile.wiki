@@ -38,5 +38,38 @@ A partir du fichier _c4-inset-list.html_ du chapitre 04 créons un fichier _inde
 Créez un dossier _css_ à la racine du projet dans lequel vous créerez un fichier _styles.css_ pour y inclure les css de l'application. 
 
 <h2 id="gMap">La page "Nous trouver"</h2>
+
+[Api Google Map et Api Key](https://developers.google.com/maps/documentation/javascript/adding-a-google-map#etape_3_obtenir_une_cle_dapi)
+
+Cliquez sur le bouton "Obtenir une clé" que vous devez insérer dans votre code.
+
+A présent pour intégrer une carte, il suffit d'ajouter un div avec un attribut id dans le corps de la page et copier-coller le code fourni sur Google Maps Api avant la fermeture du body.
+
+Le script utilisé dans cet exemple demande des coordonnées latitude/longitude que l'on peut obtenir grâce à [l'outil coordonnées gps](https://www.coordonnees-gps.fr/) fourni par Google.
+
+```html
+<div role="main" class="ui-content">
+    <div id="map"></div>
+</div>
+```
+
+```html
+<script>
+      function initMap() {
+        var paris = {lat: 48.8232469, lng: 2.3265347999999904};
+        var map = new google.maps.Map(document.getElementById('map'), {
+          zoom: 16,
+          center: paris
+        });
+        var marker = new google.maps.Marker({
+          position: paris,
+          map: map
+        });
+      }
+    </script>
+        <script async defer src="https://maps.googleapis.com/maps/api/js?key=YourApiKey&callback=initMap">
+    </script>
+````
+
 <h2 id="menus">La page "Menus"</h2>
 <h2 id="contact">La page "Nous contacter"</h2>
