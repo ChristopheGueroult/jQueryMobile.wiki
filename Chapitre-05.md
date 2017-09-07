@@ -33,9 +33,7 @@ Un simple lien indiquant aux clients qu'ils peuvent visiter une version "desktop
 
 <h2 id="homePage">La page d'accueil</h2>
 
-A partir du fichier _c4-inset-list.html_ du chapitre 04 créons un fichier _index.html_. Ajoutons une image de fond sur le body et un texte de présentation du restaurant.
-
-Créez un dossier _css_ à la racine du projet dans lequel vous créerez un fichier _styles.css_ pour y inclure les css de l'application. 
+A partir du fichier _c4-inset-list.html_ du chapitre 04 créez un fichier _index.html_. Cette page va contenir un titre, un paragraphe et une liste de liens.
 
 <h2 id="gMap">La page "Nous trouver"</h2>
 
