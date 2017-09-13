@@ -11,7 +11,7 @@
 
 <h2 id="inputs">Travailler avec input</h2>
 
-jQuery Mobile tire parti de l'attribut `ui-field-contain``, notamment en utilisant l'espace supplémentaire au format horizontal sur mobile pour placer les label et les inputs horizontalement.
+jQuery Mobile tire parti de l'attribut `ui-field-contain`, notamment en utilisant l'espace supplémentaire au format horizontal sur mobile pour placer les label et les inputs horizontalement.
 
 ```html
 <div class="ui-field-contain">
@@ -63,18 +63,18 @@ L'attribut `data-type="horizontal"` transforme les éléments radio et checkbox 
 
 <h2 id="select">Travailler avec select</h2>
 
-Comme pour les radio et checkbox, on utilise data-role=controlgroup pour regrouper un ensemble de select. L'attribut data-type=horizontal permet aussi d'aligner les select horizontalement.
+Comme pour les radio et checkbox, on utilise `data-role=controlgroup` pour regrouper un ensemble de `<select>`. L'attribut data-type=horizontal permet aussi d'aligner les select horizontalement.
 
 Par defaut, jQuery Mobile applique des styles uniquement sur le select pour en modifier l'apparence. Mais lorsque l'on clique sur un select, le menu qui arrarait prend l'apparence d'un menu classique. 
 
-Il est possible de demander à jQuery Mobile d'appliquer également des styles sur le menu interne d'un select en utilisant l'attribut data-native-menu=false. Ainsi, le menu apparaitra de manière identique sur toutes les plateformes.
+Il est possible de demander à jQuery Mobile d'appliquer également des styles sur le menu interne d'un select en utilisant l'attribut `data-native-menu=false`. Ainsi, le menu apparaitra de manière identique sur toutes les plateformes.
 
 ```html
-<fieldset data-role="controlgroup">
+<fieldset data-role="controlgroup" data-type="horizontal">
   <legend>Votre menu</legend>
 
   <label for="desert">Dessert préféré</label>
-  <select name="dessert" id="dessert">
+  <select name="dessert" id="dessert" data-native-menu="false">
     <option value="Moelleux">Moelleux</option>
     <option value="Fraisier">Fraisier</option>
     <option value="Tiramisu">Tiramisu</option>
@@ -95,7 +95,7 @@ Il est possible de demander à jQuery Mobile d'appliquer également des styles s
 
 ### Search bar
 
-Il suffit d'utiliser un input type=search et jQuery mobile gère la mise en forme et l'espace disponible pour les formats vertical et horizontal. Dès que l'on commence à saisir, un icon apparait dans l'input à droite pour supprimer la saisie.
+Il suffit d'utiliser un `<input type=search>` et jQuery mobile gère la mise en forme et l'espace disponible pour les formats vertical et horizontal. Dès que l'on commence à saisir, un icon apparait dans l'input à droite pour supprimer la saisie.
 
 ```html
 <div class="ui-field-contain">
@@ -106,9 +106,9 @@ Il suffit d'utiliser un input type=search et jQuery mobile gère la mise en form
 
 ### Champs Flip switch
 
-Les champs flip switch sont des éléments qui permettent de switcher entre 2 valeurs. Pour créer un élément flip switch, on utilise l'attribut data-role=flipswitch sur un élément checkbox.
+Les champs flip switch sont des éléments qui permettent de switcher entre 2 valeurs. Pour créer un élément flip switch, on utilise l'attribut `data-role=flipswitch` sur un élément de type checkbox.
 
-Les textes de chaque état (on / off) par défaut, sont personnalisables grâce aux attributs data-on-text et data-off-text (pour spécifier les textes) et  data-wrapper-class="custom-size-flipswitch" pour pouvoir ajouter du css (l'ajout de css est indispensable).
+Les textes de chaque état (on / off) par défaut, sont personnalisables grâce aux attributs `data-on-text` et `data-off-text` (pour spécifier les textes) et  `data-wrapper-class="custom-size-flipswitch"` pour pouvoir ajouter du css (l'ajout de css est indispensable).
 
 ```html 
 <input type="checkbox" data-role="flipswitch" name="onOff" id="onOff">
@@ -118,9 +118,9 @@ Les textes de chaque état (on / off) par défaut, sont personnalisables grâce 
 
 ###Champs Slider
 
-Comme pour les champs de recherche, les champs Slider sont basés sur le HTML5. Il suffit de créer un input de type=range avec deux attributs (min et max).
+Comme pour les champs de recherche, les champs Slider sont basés sur le HTML5. Il suffit de créer un input de type range avec deux attributs (min et max).
 
-jQuery Mobile apporte un autre attribut destiné à la mise en forme : data-highlight="true".
+jQuery Mobile apporte un autre attribut destiné à la mise en forme : `data-highlight="true"`.
 
 ```html 
 <input type="range" name="minPrice" id="minPrice" min="0" max="100" value="22" >
@@ -128,7 +128,7 @@ jQuery Mobile apporte un autre attribut destiné à la mise en forme : data-high
 <input type="range" name="maxPrice" id="maxPrice" min="0" max="100" value="22" data-highlight="true">
 ```
 
-jQuery Mobile supporte les éléments de type range dotés de 2 sliders. Il suffit d'encapsuler 2 input de type range dans un élément doté de l'attribut data-role=rangeslider.
+jQuery Mobile supporte les éléments de type range dotés de 2 sliders. Il suffit d'encapsuler 2 input de type range dans un élément doté de l'attribut `data-role=rangeslider`.
 
 ```html
 <div data-role="rangeslider">
@@ -141,7 +141,7 @@ jQuery Mobile supporte les éléments de type range dotés de 2 sliders. Il suff
 
 ### Champs Slim
 
-Particulièrement utile pour insérer des formulaires dans le footer par exemple, l'attribut data-mini=true permet d'ajouter des champs de formulaire Slim qui prendront moins de place.
+Particulièrement utile pour insérer des formulaires dans le footer par exemple, l'attribut `data-mini=true` permet d'ajouter des champs de formulaire Slim qui prendront moins de place.
 
 ```html
 <input type="search" name="recherche" id="recherche" data-mini="true">
