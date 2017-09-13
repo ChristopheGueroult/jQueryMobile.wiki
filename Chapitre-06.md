@@ -11,7 +11,7 @@
 
 <h2 id="inputs">Travailler avec input</h2>
 
-jQuery Mobile tire parti de l'attribut `ui-field-contain, notamment en utilisant l'espace supplémentaire au format horizontal sur mobile pour placer les label et les inputs horizontalement.
+jQuery Mobile tire parti de l'attribut `ui-field-contain``, notamment en utilisant l'espace supplémentaire au format horizontal sur mobile pour placer les label et les inputs horizontalement.
 
 ```html
 <div class="ui-field-contain">
@@ -41,9 +41,9 @@ Habituellement lorsqu'un utilisateur ajoute du texte dans un textarea, celui-ci 
 
 <h2 id="radio">Les boutons radio et les checkbox</h2>
 
-L'attribut data-role="controlgroup" permet de regrouper un ensemble de boutons radio ou de checkbox.
+L'attribut `data-role="controlgroup"` permet de regrouper un ensemble de boutons radio ou de checkbox.
 
-L'attribut data-type="horizontal" transforme les éléments radio et checkbox en boutons cliquables ayant le même comportement et les présente horizontalement.
+L'attribut `data-type="horizontal"` transforme les éléments radio et checkbox en boutons cliquables ayant le même comportement et les présente horizontalement.
 
 ```html
 <fieldset data-role="controlgroup" data-type="horizontal">
